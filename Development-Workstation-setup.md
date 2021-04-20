@@ -3,7 +3,6 @@ We consider 4 options;
 1. Run on Linux natively or inside a Linux virtual Box
 1. Run on Windows natively
 1. Run on Windows using the Windows Subsystem for Linux
-1. Run inside a docker Container
 
     
 # 1 - Run on Linux natively or inside a Linux virtual Box
