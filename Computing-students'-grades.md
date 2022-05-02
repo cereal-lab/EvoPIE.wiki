@@ -7,9 +7,9 @@ Each of these alternatives will be shown, during step2, along with a variable nu
 
 Limiting Factor: LF = parameter set by the instructor as a percentage representing the number of likes desired from each users to consider that they have participated fully. 
 
-Maximum Likes available to give: mL = J 
+Maximum Likes available to give: MaxLikes = J 
 
-Participation Threshold: PT = LF * mL
+Participation Threshold: PT = LF * MaxLikes
 
 If a student provides a number of likes in the range [ PT * .8 : PT ] they get full participation credit.
 
@@ -17,3 +17,17 @@ If a student provides a number of likes in the range [ PT * .8 : PT ] they get f
 
 
 # Computing the justifications grade
+
+First, we compute the score for each student s, in a given quiz:
+
+score = For all other students k:  Likes(k,s) * min( PT / likes(k) , 1 )
+
+where: 
+- Likes(k,s) is the number of likes given by student k to one of student s justifications (in this quiz)
+- Likes(k) is the total number of likes given by student k (in this quiz)
+
+The grade is then assigned based on the quartile in which the student's score places them, compared to their peers:
+[0 : 25%] --> 1 point
+(25% : 50%] --> 3 points
+(50% : 75%] --> 5 points
+(75% : 100%] --> 10 points
