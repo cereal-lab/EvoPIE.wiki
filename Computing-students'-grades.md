@@ -31,3 +31,16 @@ The grade is then assigned based on the quartile in which the student's score pl
 - (25% : 50%] --> 3 points
 - (50% : 75%] --> 5 points
 - (75% : 100%] --> 10 points
+The above are parameters that may be set differently for each quiz by the instructor.
+
+
+
+# Computing Total Grade
+
+
+The total grade is simply a weighted sum of the following: 
+- Initial Correctness Grade: 1 point per question correctly answered by the student during step 1 of the quiz 
+- Revised Correctness Grade: 1 point per question correctly answered by the student during step 2 of the quiz
+- Participation Grade: see previous section
+- Justifications Grade: see previous section
+The weights are parameters that may be set differently for each quiz by the instructor.
