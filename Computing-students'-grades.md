@@ -27,7 +27,7 @@ where:
 - Likes(k) is the total number of likes given by student k (in this quiz)
 
 The grade is then assigned based on the quartile in which the student's score places them, compared to their peers:
-[0 : 25%] --> 1 point
-(25% : 50%] --> 3 points
-(50% : 75%] --> 5 points
-(75% : 100%] --> 10 points
+- [0 : 25%] --> 1 point
+- (25% : 50%] --> 3 points
+- (50% : 75%] --> 5 points
+- (75% : 100%] --> 10 points
