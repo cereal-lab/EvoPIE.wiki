@@ -11,7 +11,7 @@ Maximum Likes available to give: MaxLikes = J
 
 Participation Threshold: PT = LF * MaxLikes
 
-If a student provides a number of likes in the range [ PT * .8 : PT ] they get full participation credit.
+If a student provides a number of likes in the range [ PT * .8 : PT ] - change: [ round(PT * .8) : PT ] - they get full participation credit.
 
 
 
@@ -23,7 +23,7 @@ First, we compute the score for each student s, in a given quiz:
 score = For all other students k:  Likes(k,s) * min( PT / likes(k) , 1 )
 
 where: 
-- Likes(k,s) is the number of likes given by student k to one of student s justifications (in this quiz)
+- Likes(k,s) is the number of likes given by student k to one of student s justifications (in this quiz) - change: Likes(k,s) is the number of likes given by k to s (in this quiz)
 - Likes(k) is the total number of likes given by student k (in this quiz)
 
 The grade is then assigned based on the quartile in which the student's score places them, compared to their peers:
