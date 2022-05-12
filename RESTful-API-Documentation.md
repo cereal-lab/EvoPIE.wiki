@@ -1,4 +1,5 @@
-Documentation for the RESTful API.
+Disclaimer: we do not have a full REST API available in the sense that it would be difficult to write a single page application that would interact with our server via such an API. 
+While some key methods are still missing, we have already a solid foundation that enabled us to make the current flask-based application more asynchronous.
 
 | Model | route | method | notes|
 |-------|-------|--------|------|		
