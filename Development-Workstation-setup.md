@@ -176,3 +176,8 @@ To run the app and access it from a browser running on windows:
 To open the web app from your browser from windows, open a WSL terminal to get its internal IP address;
 ```ip addr```
 Now you may open a browser at http://www.xxx.yyy.zzz:5000/ with the IP address you just got.
+
+# How to use SQLAlchemy from the Python shell
+
+1. From a terminal in the EvoPie folder, run `flask shell`
+2. Enter `from evopie import *` to import the DB setup and models
